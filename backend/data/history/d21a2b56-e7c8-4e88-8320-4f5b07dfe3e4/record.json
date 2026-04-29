@@ -1,0 +1,112 @@
+{
+  "id": "d21a2b56-e7c8-4e88-8320-4f5b07dfe3e4",
+  "created_at": "2026-04-29T20:07:51.764503+00:00",
+  "content_type": "image/png",
+  "image_name": "image.png",
+  "raw_text": "Auf einer Fahrbahn mit mehreren Fahrstreifen fiir eine Richtung endet ein Fahrstreifen. Wie haben\n\nSie sich auf dem durchgehenden Fahrstreifen zu verhalten?\n\nIch muss\n\nL\nL\n\n- an den am Weiterfahren gehinderten\nFahrzeugen vorbeifahren\n\n- Blickkontakt aufnehmen und dann je\nnach Situation entscheiden\n\n- den am Weiterfahren gehinderten\nFahrzeugen den Ubergang nach dem\nReiBverschlussverfahren erméglichen",
+  "analysis": {
+    "summary": "该文本描述了在多车道道路上一条车道终止时，驾驶员在连续车道上应如何行为。",
+    "vocabulary": [
+      {
+        "word": "Fahrbahn",
+        "part_of_speech": "名词",
+        "meaning_zh": "行车道",
+        "example": "Auf einer Fahrbahn mit mehreren Fahrstreifen..."
+      },
+      {
+        "word": "Fahrstreifen",
+        "part_of_speech": "名词",
+        "meaning_zh": "车道",
+        "example": "...mit mehreren Fahrstreifen..."
+      },
+      {
+        "word": "enden",
+        "part_of_speech": "动词",
+        "meaning_zh": "结束",
+        "example": "...endet ein Fahrstreifen."
+      },
+      {
+        "word": "durchgehend",
+        "part_of_speech": "形容词",
+        "meaning_zh": "连续的",
+        "example": "...auf dem durchgehenden Fahrstreifen..."
+      },
+      {
+        "word": "verhalten",
+        "part_of_speech": "动词",
+        "meaning_zh": "行为，表现",
+        "example": "Wie haben Sie sich...zu verhalten?"
+      },
+      {
+        "word": "vorbeifahren",
+        "part_of_speech": "动词",
+        "meaning_zh": "驶过，经过",
+        "example": "...an den...Fahrzeugen vorbeifahren"
+      },
+      {
+        "word": "Blickkontakt",
+        "part_of_speech": "名词",
+        "meaning_zh": "眼神接触",
+        "example": "Blickkontakt aufnehmen"
+      },
+      {
+        "word": "Reißverschlussverfahren",
+        "part_of_speech": "名词",
+        "meaning_zh": "拉链式并道法",
+        "example": "...nach dem Reißverschlussverfahren..."
+      },
+      {
+        "word": "ermöglichen",
+        "part_of_speech": "动词",
+        "meaning_zh": "使可能",
+        "example": "...den Übergang...ermöglichen"
+      }
+    ],
+    "grammar_points": [
+      {
+        "rule": "情态动词 + 不定式",
+        "sentence_example": "Wie haben Sie sich...zu verhalten?",
+        "explanation_zh": "haben...zu + 不定式表示必须做某事，相当于 müssen。"
+      },
+      {
+        "rule": "介词 + 名词 + 动词",
+        "sentence_example": "an den...Fahrzeugen vorbeifahren",
+        "explanation_zh": "vorbeifahren an + 第三格，表示从某物旁边驶过。"
+      },
+      {
+        "rule": "名词 + 动词 + 介词短语",
+        "sentence_example": "den...Fahrzeugen den Übergang...ermöglichen",
+        "explanation_zh": "ermöglichen + 第三格宾语 + 第四格宾语，表示使某人能够做某事。"
+      }
+    ],
+    "sentence_breakdown": [
+      {
+        "original_sentence": "Auf einer Fahrbahn mit mehreren Fahrstreifen für eine Richtung endet ein Fahrstreifen.",
+        "structure": "地点状语 + 主语 + 谓语",
+        "explanation_zh": "在一个方向有多条车道的行车道中，一条车道终止。"
+      },
+      {
+        "original_sentence": "Wie haben Sie sich auf dem durchgehenden Fahrstreifen zu verhalten?",
+        "structure": "疑问词 + 谓语 + 主语 + 反身代词 + 状语 + 不定式",
+        "explanation_zh": "您在连续车道上应如何行为？"
+      },
+      {
+        "original_sentence": "Ich muss an den am Weiterfahren gehinderten Fahrzeugen vorbeifahren",
+        "structure": "主语 + 情态动词 + 介词短语 + 动词不定式",
+        "explanation_zh": "我必须从被阻碍继续行驶的车辆旁边驶过。"
+      },
+      {
+        "original_sentence": "Blickkontakt aufnehmen und dann je nach Situation entscheiden",
+        "structure": "动词短语 + 连词 + 状语 + 动词不定式",
+        "explanation_zh": "进行眼神接触，然后根据情况决定。"
+      },
+      {
+        "original_sentence": "den am Weiterfahren gehinderten Fahrzeugen den Übergang nach dem Reißverschlussverfahren ermöglichen",
+        "structure": "第三格宾语 + 第四格宾语 + 状语 + 动词不定式",
+        "explanation_zh": "使被阻碍继续行驶的车辆能够按照拉链式并道法进行并道。"
+      }
+    ],
+    "full_translation": "在一个方向有多条车道的行车道中，一条车道终止。您在连续车道上应如何行为？我必须从被阻碍继续行驶的车辆旁边驶过。进行眼神接触，然后根据情况决定。使被阻碍继续行驶的车辆能够按照拉链式并道法进行并道。"
+  },
+  "analysis_error": null
+}
